@@ -1,0 +1,5 @@
+# For the static files: they are served without the Worker.
+/*
+  Content-Security-Policy: default-src 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer

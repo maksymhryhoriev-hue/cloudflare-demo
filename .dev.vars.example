@@ -1,0 +1,10 @@
+# Copy to .dev.vars and replace the value with the output of: openssl rand -base64 32
+# It signs the session cookie: a new value ends all sessions.
+SESSION_SECRET=replace-me
+
+# Optional, to save neurons:
+# How many vacancies one search evaluates, 20 by default.
+# VACANCIES_PER_SEARCH=2
+# Select, evaluate and chat with a model in Ollama instead of Workers AI. Only the conversion of a PDF, which is free,
+# still uses Cloudflare.
+# OLLAMA_MODEL=gemma4:26b

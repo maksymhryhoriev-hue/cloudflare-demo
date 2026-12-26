@@ -1,0 +1,98 @@
+{
+  "list": {
+    "jobs": [
+      {
+        "id": 8420352,
+        "title": "Account Executive, Commercial",
+        "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352",
+        "first_published": "2026-12-15T11:14:49-05:00",
+        "location": {
+          "name": "Hybrid"
+        },
+        "metadata": [
+          {
+            "name": "Cost Center",
+            "value": "5100 - Mid Market"
+          },
+          {
+            "name": "Job Posting Location",
+            "value": [
+              "Amsterdam, Netherlands"
+            ]
+          },
+          {
+            "name": "Career Site Department",
+            "value": [
+              "Sales"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 8476821,
+        "title": "Principal Forward Deployed Engineer",
+        "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8476821?gh_jid=8476821",
+        "first_published": "2026-12-22T12:23:51-05:00",
+        "location": {
+          "name": "Distributed; Hybrid"
+        },
+        "metadata": [
+          {
+            "name": "Cost Center",
+            "value": "5430 - Developer GTM"
+          },
+          {
+            "name": "Job Posting Location",
+            "value": [
+              "Austin, US",
+              "Denver, CO",
+              "New York, NY",
+              "San Francisco, CA"
+            ]
+          },
+          {
+            "name": "Career Site Department",
+            "value": [
+              "Engineering",
+              "Sales"
+            ]
+          }
+        ]
+      },
+      {
+        "id": 8159206,
+        "title": "Network Security Engineer ",
+        "absolute_url": "https://boards.greenhouse.io/cloudflare/jobs/8159206?gh_jid=8159206",
+        "first_published": "2026-09-02T08:58:38-04:00",
+        "location": {
+          "name": "Hybrid"
+        },
+        "metadata": [
+          {
+            "name": "Cost Center",
+            "value": "5700 - Customer Support"
+          },
+          {
+            "name": "Job Posting Location",
+            "value": [
+              "Lisbon, Portugal"
+            ]
+          },
+          {
+            "name": "Career Site Department",
+            "value": [
+              "Customer Support"
+            ]
+          }
+        ]
+      }
+    ],
+    "meta": {
+      "total": 3
+    }
+  },
+  "vacancy": {
+    "id": 8414193,
+    "content": "&lt;p&gt;&lt;strong&gt;Responsibilities&lt;/strong&gt;&lt;/p&gt;\n&lt;ul&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Ensure customer satisfaction.&lt;/span&gt;&lt;/li&gt;\n&lt;li style=&quot;font-weight: 400;&quot;&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;&amp;lt; 25% travel.&lt;/span&gt;&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;strong&gt;What&#39;ll you do&lt;/strong&gt;&lt;/p&gt;\n&lt;h3 class=&quot;&quot; data-path-to-node=&quot;0&quot;&gt;&lt;strong data-path-to-node=&quot;0&quot; data-index-in-node=&quot;0&quot;&gt;Compensation&lt;/strong&gt;&lt;/h3&gt;\n&lt;ul data-path-to-node=&quot;1&quot;&gt;\n&lt;li&gt;\n&lt;p data-path-to-node=&quot;1,0,0&quot;&gt;For Denmark based hires: Estimated annual salary is between DKK 1,244,000 - DKK 1,711,000.&lt;/p&gt;\n&lt;/li&gt;\n&lt;/ul&gt;\n&lt;p&gt;&lt;span style=&quot;font-weight: 400;&quot;&gt;Please note that applicants who progress to the offer stage of the interview process may be asked to attend an in-person interview within one of the Cloudflare Offices or Cloudflare Hubs.&amp;nbsp; More details about this will be available at that stage of the interview process.&lt;/span&gt;&lt;/p&gt;\n"
+  }
+}
